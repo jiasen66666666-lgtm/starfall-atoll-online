@@ -167,6 +167,7 @@ const server = http.createServer(async (req, res) => {
          把它覆盖成 0，3 人时更容易丢技能。改用递增序号，房主认序号变化。 */
       seq: cur.seq + (pressed ? 1 : 0),
       sk: pressed || cur.sk,
+      casts: pressed ? [...(cur.casts||[]),{seq:cur.seq+1,id:pressed,aim:b.aim,keys:b.keys,t:Date.now()}].slice(-5) : (cur.casts||[]),
       t: Date.now()
     };
     return json(res, { ok: true });
