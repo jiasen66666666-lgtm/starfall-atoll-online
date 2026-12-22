@@ -1,0 +1,36 @@
+﻿星陨环礁 · 暗潮版　造型参考与许可
+
+本版敌人使用自主编写的参数化三维几何、关节运动与特效。参考了以下公开作品的题材和动作说明。未下载、导入、重新分发这些模型的网格、贴图、骨骼、动画或预览图片，未使用原文件做修改。下列对应项说明本次原创实现的差异，不能据此认为原作者为本游戏背书。
+所列 Sketchfab 页面作品的作者标注许可均为 Creative Commons Attribution 4.0 International（CC BY 4.0）。
+许可链接 https://creativecommons.org/licenses/by/4.0/
+此项许可适用于所列参考作品，不代表游戏整体许可。
+
+01　裂隙蛛 · 分节八足、抬肢扑击与精英护甲
+Spider animated character — TheGameAssets
+https://sketchfab.com/3d-models/spider-animated-character-746f5c5173ce4f47ad0970b62ee4106e
+CC BY 4.0
+
+02　深渊巨口 · 鳍刺、双排獠牙和咬合姿态
+"Abbysor" The Sea Monster (PSX) Animated — 3D Workshop
+https://sketchfab.com/3d-models/abbysor-the-sea-monster-psx-animated-d4e92e61086b438da05c82050ca34ca1
+CC BY 4.0
+
+03　断剑骸卫 · 盾、剑、角盔与下劈动作
+Low Poly Skeleton — Maksim Batyrev
+https://sketchfab.com/3d-models/low-poly-skeleton-a4951afd46e848769febb63a463e085d
+CC BY 4.0
+
+04　巨斧兽王 · 重甲、披风、双刃斧和地裂
+Low-poly orc — Riltariki
+https://sketchfab.com/3d-models/low-poly-orc-62f1637181cb4f6aa38897f5b7ab5edf
+CC BY 4.0
+
+05　潜渊巨鱿 · 单眼、骨冠、十条分段触腕和水浪
+Lurker - Rigged and Animated — HighPolyDensity
+https://sketchfab.com/3d-models/lurker-rigged-and-animated-28b3e1a216904de7ad212368fb9d8f59
+CC BY 4.0
+
+06　海山蛛母 · 八足、甲壳、骨刺和网纹
+Haishan Boss — PixelTea
+https://sketchfab.com/3d-models/haishan-boss-a8509d1d6ca54f5dbc0673749fcb8a5e
+CC BY 4.0
